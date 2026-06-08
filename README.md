@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Aril 👋
 
-<!--
-**arilsaputra-code/arilsaputra-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud Infrastructure and DevOps enthusiast focused on building scalable, reliable, and automated computing environments.
 
-Here are some ideas to get you started:
+## 🚀 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cloud Infrastructure
+- DevOps Engineering
+- Infrastructure Automation
+- Distributed Systems
+- High Performance Computing
+
+## 🛠 Technologies
+
+- Linux
+- Docker
+- Python
+- Git
+- Infrastructure Automation Tools
+
+## 📚 Currently Exploring
+
+- AMD ROCm
+- GPU Computing
+- Cloud Native Platforms
+- Infrastructure Monitoring
+- Container Orchestration
+
+## 🎯 Goals
+
+Design reliable infrastructure, automate operational workflows, and optimize resource utilization in modern cloud environments.
